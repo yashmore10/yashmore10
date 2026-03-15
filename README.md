@@ -1,16 +1,22 @@
-## Hi there 👋
+## 👋 Hey, I'm Yash
 
-<!--
-**yashmore10/yashmore10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer focused on building modern, scalable applications with **Flutter**.
 
-Here are some ideas to get you started:
+I have experience designing clean architectures, building performant mobile apps, and integrating backend services. Along with Flutter, I work with **Spring Boot** for backend development and have experience in **native Android development using Kotlin**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas into real products, solving complex problems, and writing clean, maintainable code.
+
+### ⚙️ Tech Stack
+- **Mobile:** Flutter, Dart
+- **Backend:** Spring Boot, REST APIs
+- **Android:** Kotlin
+- **Programming:** Java
+- **Tools:** Git, GitHub, Firebase, Supabase
+
+### 🚀 What I Focus On
+- Building scalable mobile applications
+- Clean architecture & maintainable code
+- Backend integration with modern APIs
+- Performance-optimized Flutter apps
+
+Always building, always improving.
